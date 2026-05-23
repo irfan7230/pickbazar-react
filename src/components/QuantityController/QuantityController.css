@@ -1,0 +1,72 @@
+/* ============================================
+   QuantityController Styles
+   ============================================ */
+.qty-controller {
+  display: inline-flex;
+  align-items: center;
+  background: var(--color-primary);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  box-shadow: var(--shadow-primary);
+  animation: bounceIn 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55) both;
+}
+
+.qty-controller__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  color: var(--color-white);
+  cursor: pointer;
+  transition: background var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.qty-controller__btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.qty-controller__btn:active {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.qty-controller__count {
+  color: var(--color-white);
+  font-weight: var(--font-weight-bold);
+  text-align: center;
+  min-width: 24px;
+  user-select: none;
+  transition: all var(--transition-fast);
+}
+
+/* ---- Sizes ---- */
+.qty-controller--sm .qty-controller__btn {
+  width: 30px;
+  height: 30px;
+}
+
+.qty-controller--sm .qty-controller__count {
+  font-size: var(--font-size-sm);
+  min-width: 22px;
+}
+
+.qty-controller--md .qty-controller__btn {
+  width: 36px;
+  height: 36px;
+}
+
+.qty-controller--md .qty-controller__count {
+  font-size: var(--font-size-base);
+  min-width: 28px;
+}
+
+.qty-controller--lg .qty-controller__btn {
+  width: 42px;
+  height: 42px;
+}
+
+.qty-controller--lg .qty-controller__count {
+  font-size: var(--font-size-lg);
+  min-width: 36px;
+}
